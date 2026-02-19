@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuclear Fusion | Interactive Lesson</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @keyframes pulse-gold {
+            0%, 100% { transform: scale(1); filter: drop-shadow(0 0 10px rgba(251, 191, 36, 0.5)); }
+            50% { transform: scale(1.05); filter: drop-shadow(0 0 25px rgba(251, 191, 36, 0.8)); }
+        }
+        .animate-pulse-gold { animation: pulse-gold 3s infinite ease-in-out; }
+        .transition-all { transition: all 0.3s ease; }
+        input:focus { outline: 2px solid #f97316; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans leading-relaxed">
+
+    <!-- Hero Section -->
+    <header class="bg-gradient-to-r from-orange-500 to-red-600 text-white py-16 px-6 shadow-xl">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-2/3">
+                <span class="bg-white/20 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-4 inline-block">Physics Module</span>
+                <h1 class="text-5xl md:text-7xl font-black mb-4 tracking-tight">NUCLEAR FUSION</h1>
+                <p class="text-xl opacity-90 font-medium max-w-xl">Harnessing the power of the sun: The joining of small nuclei to release enormous energy.</p>
+                <div class="mt-8 flex flex-wrap gap-2">
+                    <span class="bg-white/10 border border-white/20 px-3 py-1 rounded-full text-sm">Fission</span>
+                    <span class="bg-white/10 border border-white/20 px-3 py-1 rounded-full text-sm">Chain Reaction</span>
+                    <span class="bg-white/10 border border-white/20 px-3 py-1 rounded-full text-sm">Deuterium</span>
+                    <span class="bg-white/10 border border-white/20 px-3 py-1 rounded-full text-sm">Tritium</span>
+                </div>
+            </div>
+            <div class="md:w-1/3 mt-12 md:mt-0 flex justify-center">
+                <div class="relative">
+                    <i class="fa-solid fa-sun text-9xl text-yellow-300 animate-pulse-gold"></i>
+                    <div class="absolute inset-0 bg-yellow-400 blur-3xl opacity-20 animate-pulse"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-12 space-y-20">
+
+        <!-- Learning Objectives -->
+        <section class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex items-start gap-4">
+                <div class="bg-orange-100 p-3 rounded-xl text-orange-600"><i class="fa-solid fa-bolt"></i></div>
+                <div><h3 class="font-bold">Describe</h3><p class="text-sm text-slate-500">How nuclei join and release energy.</p></div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex items-start gap-4">
+                <div class="bg-blue-100 p-3 rounded-xl text-blue-600"><i class="fa-solid fa-microscope"></i></div>
+                <div><h3 class="font-bold">Identify</h3><p class="text-sm text-slate-500">Products like Helium and isotopes of Hydrogen.</p></div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex items-start gap-4">
+                <div class="bg-green-100 p-3 rounded-xl text-green-600"><i class="fa-solid fa-earth-americas"></i></div>
+                <div><h3 class="font-bold">Evaluate</h3><p class="text-sm text-slate-500">Economic and environmental impacts.</p></div>
+            </div>
+        </section>
+
+        <!-- Core Content -->
+        <section class="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-slate-100">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h2 class="text-3xl font-bold text-slate-800 flex items-center gap-3">
+                        <i class="fa-solid fa-circle-info text-orange-500"></i> What is Fusion?
+                    </h2>
+                    <p class="text-lg text-slate-600">
+                        Nuclear fusion is the <strong class="text-slate-900">joining of small nuclei</strong> to form large nuclei and release energy.
+                    </p>
+                    <p class="text-slate-600">
+                        It occurs naturally in stars where temperatures reach <span class="font-bold text-orange-600">100,000,000°C</span>. On Earth, fusion is difficult because high energy is needed to overcome the <strong class="text-slate-900">repulsive force</strong> between positive nuclei.
+                    </p>
+                    <div class="bg-slate-900 text-white p-6 rounded-2xl shadow-inner">
+                        <p class="text-xs uppercase tracking-widest text-slate-400 mb-2">Mass-Energy Equivalence</p>
+                        <p class="text-3xl font-serif italic text-center">ΔE = Δm × c²</p>
+                        <p class="text-xs mt-3 text-slate-500 text-center">Mass lost is converted into pure energy.</p>
+                    </div>
+                </div>
+                <div class="bg-orange-50 rounded-2xl p-8 border border-orange-100 flex flex-col items-center">
+                    <h3 class="font-bold mb-6 text-orange-800 text-sm uppercase">Reaction Summary</h3>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="flex flex-col items-center">
+                            <div class="w-12 h-12 bg-red-500 rounded-full border-2 border-red-700 flex items-center justify-center text-white font-bold">¹H</div>
+                            <span class="text-[10px] mt-1 font-bold">Hydrogen</span>
+                        </div>
+                        <i class="fa-solid fa-plus text-slate-300"></i>
+                        <div class="flex flex-col items-center">
+                            <div class="w-12 h-12 bg-orange-500 rounded-full border-2 border-orange-700 flex items-center justify-center text-white font-bold">³H</div>
+                            <span class="text-[10px] mt-1 font-bold">Tritium</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right text-slate-300"></i>
+                        <div class="flex flex-col items-center">
+                            <div class="w-16 h-16 bg-blue-500 rounded-full border-2 border-blue-700 flex items-center justify-center text-white font-bold text-xl">⁴He</div>
+                            <span class="text-[10px] mt-1 font-bold">Helium</span>
+                        </div>
+                    </div>
+                    <div class="text-sm font-mono bg-white px-4 py-2 rounded-lg border border-orange-200">
+                        ¹₁H + ³₁H → ⁴₂He + Energy
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Process -->
+        <section class="space-y-8">
+            <h2 class="text-3xl font-bold text-center">The Fusion Process</h2>
+            <div class="bg-slate-900 rounded-3xl p-8 text-white">
+                <div class="flex justify-center gap-4 mb-10 overflow-x-auto pb-2">
+                    <button onclick="switchStep(0)" id="btn-0" class="step-btn px-6 py-2 rounded-full font-bold bg-orange-500 text-white">Stage 1</button>
+                    <button onclick="switchStep(1)" id="btn-1" class="step-btn px-6 py-2 rounded-full font-bold bg-slate-800 text-slate-400">Stage 2</button>
+                    <button onclick="switchStep(2)" id="btn-2" class="step-btn px-6 py-2 rounded-full font-bold bg-slate-800 text-slate-400">Stage 3</button>
+                </div>
+                
+                <div id="visual-area" class="flex flex-col items-center min-h-[300px] justify-center text-center">
+                    <div id="particles" class="flex items-center gap-8 mb-8 h-24">
+                        <!-- Dynamic content -->
+                    </div>
+                    <p id="step-desc" class="max-w-xl text-lg text-slate-300 italic"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pros and Cons -->
+        <section class="grid md:grid-cols-2 gap-8">
+            <div class="bg-green-50 border border-green-100 rounded-3xl p-8">
+                <h3 class="text-2xl font-bold text-green-800 mb-6 flex items-center gap-3"><i class="fa-solid fa-circle-check"></i> Advantages</h3>
+                <ul class="space-y-4 text-green-900">
+                    <li class="flex gap-3 items-start"><span class="font-bold text-green-600">01</span> Fuel (Hydrogen) is widely available.</li>
+                    <li class="flex gap-3 items-start"><span class="font-bold text-green-600">02</span> Releases more energy per kg than fission.</li>
+                    <li class="flex gap-3 items-start"><span class="font-bold text-green-600">03</span> Does not produce long-lived nuclear waste.</li>
+                    <li class="flex gap-3 items-start"><span class="font-bold text-green-600">04</span> No greenhouse gases produced.</li>
+                </ul>
+            </div>
+            <div class="bg-red-50 border border-red-100 rounded-3xl p-8">
+                <h3 class="text-2xl font-bold text-red-800 mb-6 flex items-center gap-3"><i class="fa-solid fa-circle-xmark"></i> Disadvantages</h3>
+                <ul class="space-y-4 text-red-900">
+                    <li class="flex gap-3 items-start"><span class="font-bold text-red-600">01</span> Very high temperature (100M°C) required.</li>
+                    <li class="flex gap-3 items-start"><span class="font-bold text-red-600">02</span> Difficult to contain hot plasma on Earth.</li>
+                    <li class="flex gap-3 items-start"><span class="font-bold text-red-600">03</span> Expensive to develop and initiate reaction.</li>
+                    <li class="flex gap-3 items-start"><span class="font-bold text-red-600">04</span> Not yet economically viable for power.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Progress Check -->
+        <section class="bg-slate-200 rounded-3xl p-8 md:p-12">
+            <h2 class="text-3xl font-bold text-center mb-10">Progress Check</h2>
+            <div id="progress-container" class="space-y-6 max-w-3xl mx-auto">
+                <!-- Injected via JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-white py-12 text-center px-6">
+        <p class="font-bold opacity-50">STEMATRIX Interactive Physics Series</p>
+        <p class="text-sm opacity-30 mt-2">&copy; 2024 Nuclear Fusion Lesson Template</p>
+    </footer>
+
+    <script>
+        // --- Data ---
+        const fusionData = [
+            { 
+                parts: ['¹H', '¹H'], result: '²H', 
+                desc: "Hydrogen fuses with another hydrogen to produce Deuterium (an isotope of hydrogen), releasing energy." 
+            },
+            { 
+                parts: ['²H', '¹H'], result: '³He', 
+                desc: "Deuterium fuses with another hydrogen nucleus to produce Helium-3, releasing even more energy." 
+            },
+            { 
+                parts: ['³He', '³He'], result: '⁴He', 
+                desc: "Two Helium-3 nuclei fuse to produce a stable Helium-4 nucleus and two hydrogen nuclei which refuel the process." 
+            }
+        ];
+
+        const progressChecks = [
+            { q: "What is nuclear fusion?", keywords: ["join", "small", "nuclei", "large", "release", "energy"], model: "Joining of small nuclei to form large nuclei and release energy." },
+            { q: "Where does nuclear fusion naturally take place?", keywords: ["sun", "star"], model: "Fusion occurs naturally in the sun and other stars." },
+            { q: "Balance: 1¹H + [ ? ] → ⁴₂He", keywords: ["3", "1", "h", "tritium"], model: "³₁H (Tritium)" },
+            { q: "Why was Pons and Fleischmann's finding (cold fusion) not accepted?", keywords: ["peer", "evidence", "replicate"], model: "Results were not replicable and lacked peer-reviewed evidence." },
+            { q: "Compare fusion and fission (energy/waste).", keywords: ["more", "energy", "less", "waste"], model: "Fusion releases more energy per kg and produces no nuclear waste compared to fission." }
+        ];
+
+        // --- Logic ---
+
+        // 1. Fusion Animation Switch
+        function switchStep(index) {
+            const step = fusionData[index];
+            const area = document.getElementById('particles');
+            const desc = document.getElementById('step-desc');
+            const btns = document.querySelectorAll('.step-btn');
+
+            btns.forEach((b, i) => {
+                b.className = `step-btn px-6 py-2 rounded-full font-bold transition-all ${i === index ? 'bg-orange-500 text-white scale-110 shadow-lg' : 'bg-slate-800 text-slate-400'}`;
+            });
+
+            area.innerHTML = '';
+            step.parts.forEach((p, i) => {
+                const node = document.createElement('div');
+                node.className = "w-16 h-16 bg-red-500 rounded-full border-4 border-red-700 flex items-center justify-center font-bold text-xl animate-pulse shadow-xl";
+                node.innerText = p;
+                area.appendChild(node);
+                if (i < step.parts.length - 1) {
+                    const plus = document.createElement('span');
+                    plus.innerText = "+";
+                    plus.className = "text-3xl font-bold text-orange-400";
+                    area.appendChild(plus);
+                }
+            });
+
+            const arrow = document.createElement('i');
+            arrow.className = "fa-solid fa-arrow-right text-2xl text-slate-600";
+            area.appendChild(arrow);
+
+            const result = document.createElement('div');
+            result.className = "w-20 h-20 bg-blue-500 rounded-full border-4 border-blue-700 flex items-center justify-center font-bold text-2xl shadow-[0_0_20px_rgba(59,130,246,0.5)]";
+            result.innerText = step.result;
+            area.appendChild(result);
+
+            desc.innerText = step.desc;
+        }
+
+        // 2. Progress Check Generator
+        function renderProgress() {
+            const container = document.getElementById('progress-container');
+            progressChecks.forEach((check, i) => {
+                const div = document.createElement('div');
+                div.className = "bg-white p-6 rounded-2xl shadow-sm border border-slate-200 transition-all";
+                div.id = `pc-box-${i}`;
+                div.innerHTML = `
+                    <p class="font-bold text-slate-700 mb-3">Q${i+1}: ${check.q}</p>
+                    <div class="flex gap-2">
+                        <input type="text" id="pc-input-${i}" placeholder="Type answer..." class="flex-1 bg-slate-50 p-3 rounded-xl border border-slate-200 focus:bg-white transition-all">
+                        <button onclick="checkAnswer(${i})" class="bg-slate-800 text-white px-5 py-2 rounded-xl font-bold hover:bg-black transition-all">Mark</button>
+                    </div>
+                    <div id="pc-feedback-${i}" class="hidden mt-4 text-sm p-3 rounded-xl border"></div>
+                `;
+                container.appendChild(div);
+            });
+        }
+
+        function checkAnswer(i) {
+            const input = document.getElementById(`pc-input-${i}`).value.toLowerCase();
+            const feedback = document.getElementById(`pc-feedback-${i}`);
+            const box = document.getElementById(`pc-box-${i}`);
+            const check = progressChecks[i];
+            
+            const matchCount = check.keywords.filter(k => input.includes(k)).length;
+            const percentage = matchCount / check.keywords.length;
+
+            feedback.classList.remove('hidden');
+            
+            if (percentage > 0.6) {
+                feedback.className = "mt-4 text-sm p-3 rounded-xl border bg-green-50 border-green-200 text-green-800";
+                feedback.innerHTML = `<strong>Great!</strong> Your answer covers the key points. <br><span class="opacity-70">Model: ${check.model}</span>`;
+                box.className = "bg-white p-6 rounded-2xl shadow-sm border-2 border-green-400 transition-all";
+            } else if (percentage > 0.2) {
+                feedback.className = "mt-4 text-sm p-3 rounded-xl border bg-yellow-50 border-yellow-200 text-yellow-800";
+                feedback.innerHTML = `<strong>Partially correct.</strong> Try to include more keywords like: <em>${check.keywords.join(', ')}</em>. <br><span class="opacity-70">Model: ${check.model}</span>`;
+                box.className = "bg-white p-6 rounded-2xl shadow-sm border-2 border-yellow-400 transition-all";
+            } else {
+                feedback.className = "mt-4 text-sm p-3 rounded-xl border bg-red-50 border-red-200 text-red-800";
+                feedback.innerHTML = `<strong>Incorrect.</strong> Key points missed. <br><span class="opacity-70">Model: ${check.model}</span>`;
+                box.className = "bg-white p-6 rounded-2xl shadow-sm border-2 border-red-400 transition-all";
+            }
+        }
+
+        // --- Init ---
+        window.onload = () => {
+            switchStep(0);
+            renderProgress();
+        };
+    </script>
+</body>
+</html>
